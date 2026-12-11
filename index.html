@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MandiX – Grocery &amp; Vegetable Market</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🥬 Mandi<span>X</span></div>
+    <div class="status"><span class="dot" id="liveDot"></span><span id="lastUpdated">Connecting…</span></div>
+    <a class="btn ghost" href="admin.html">Admin</a>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+  <main class="container">
+    <section class="cards">
+      <div class="card"><h4>Items listed</h4><p id="statCount">–</p></div>
+      <div class="card up"><h4>Top gainer</h4><p id="statGain">–</p></div>
+      <div class="card down"><h4>Top loser</h4><p id="statLoss">–</p></div>
+      <div class="card"><h4>Market mood</h4><p id="statMood">–</p></div>
+    </section>
+
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search item (e.g. Tomato)…">
+      <div id="cats" class="chips"></div>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th></th><th data-sort="name">Item</th><th data-sort="category">Category</th>
+            <th data-sort="price" class="num">Price (₹)</th>
+            <th data-sort="change_pct" class="num">Change</th><th>Trend</th>
+          </tr>
+        </thead>
+        <tbody id="rows"><tr><td colspan="6" class="empty">Loading prices…</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note">Prices are simulated demo data and refresh automatically. Click any row for the price chart. ★ adds an item to your watchlist.</p>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <h3 id="mTitle"></h3>
+      <canvas id="chart" width="640" height="300"></canvas>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

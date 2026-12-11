@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MandiX – Admin</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🥬 Mandi<span>X</span> <small>Admin</small></div>
+    <div></div>
+    <div><a class="btn ghost" href="index.html">Market</a> <button class="btn ghost" id="logoutBtn" hidden>Logout</button></div>
+  </header>
+
+  <main class="container narrow">
+    <section class="panel" id="loginPanel" hidden>
+      <h2>Admin login</h2>
+      <input id="user" placeholder="Username" autocomplete="username">
+      <input id="pass" type="password" placeholder="Password" autocomplete="current-password">
+      <button class="btn" id="loginBtn">Login</button>
+      <p class="msg" id="loginMsg"></p>
+    </section>
+
+    <div id="adminArea" hidden>
+      <section class="panel">
+        <h2>Update price</h2>
+        <select id="itemSelect"></select>
+        <input id="newPrice" type="number" step="0.01" min="0.01" placeholder="New price (₹)">
+        <button class="btn" id="updateBtn">Update</button>
+        <p class="msg" id="updMsg"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Add new item</h2>
+        <input id="aName" placeholder="Item name">
+        <input id="aCat" placeholder="Category (Vegetables, Grocery…)">
+        <input id="aUnit" placeholder="Unit (kg, dozen, litre)" value="kg">
+        <input id="aPrice" type="number" step="0.01" min="0.01" placeholder="Starting price (₹)">
+        <button class="btn" id="addBtn">Add item</button>
+        <p class="msg" id="addMsg"></p>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+data/*.db
+data/*.sqlite
+.DS_Store
+.vscode/
+.idea/
